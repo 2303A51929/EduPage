@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class Study Resources</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(120deg, #ffecd2, #fcb69f);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background: #fff;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+      text-align: center;
+      max-width: 600px;
+      width: 90%;
+    }
+
+    h1 {
+      color: #2c3e50;
+      margin-bottom: 25px;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+
+    p {
+      color: #555;
+      margin-bottom: 25px;
+      font-size: 1rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+
+    ul li a {
+      display: block;
+      text-decoration: none;
+      font-size: 1.1rem;
+      font-weight: 500;
+      padding: 14px;
+      border-radius: 10px;
+      transition: 0.3s ease;
+      color: #fff;
+    }
+
+    /* Different Colors for Each Card */
+    ul li:nth-child(1) a { background: #27ae60; }   /* Green */
+    ul li:nth-child(2) a { background: #2980b9; }   /* Blue */
+    ul li:nth-child(3) a { background: #8e44ad; }   /* Purple */
+    ul li:nth-child(4) a { background: #e67e22; }   /* Orange */
+    ul li:nth-child(5) a { background: #c0392b; }   /* Red */
+
+    /* Hover Effects */
+    ul li a:hover {
+      transform: scale(1.05);
+      box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      margin-top: 25px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Class Study Resources</h1>
+    <p>Here are some of the best online platforms to learn coding, solve problems, and explore documentation.</p>
+    <ul>
+      <li><a href="https://www.geeksforgeeks.org/" target="_blank">GeeksforGeeks - Learn CS Concepts</a></li>
+      <li><a href="https://www.w3schools.com/" target="_blank">W3Schools - Beginner Friendly Tutorials</a></li>
+      <li><a href="https://developer.mozilla.org/" target="_blank">MDN Docs - Web Development Guide</a></li>
+      <li><a href="https://leetcode.com/" target="_blank">LeetCode - Coding Practice</a></li>
+      <li><a href="https://stackoverflow.com/" target="_blank">Stack Overflow - Community Q&A</a></li>
+    </ul>
+    <footer>✨ Happy Learning & Keep Coding! ✨</footer>
+  </div>
+</body>
+</html>
